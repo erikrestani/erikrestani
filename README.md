@@ -58,7 +58,7 @@
 ## 🚀 PROJECTS
 
 ### 🌐 Personal Portfolio
-> Minimalist web portfolio — your digital identity
+> Minimalist web portfolio 
 
 🔗 https://projeto-portifolio-lake.vercel.app/
 
